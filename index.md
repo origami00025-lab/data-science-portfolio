@@ -21,4 +21,16 @@ Median petal lengths are 1.50, 4.35 and 5.55 cm for setosa, versicolor and virgi
 
 Source: Fisher, R. (1936). *Iris*. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76. Data: CC BY 4.0; source measurements retained, column headers added.
 
+## Semester team project — Trade and housing prices in Macao
+
+Team 02 compared goods exports, gaming services and visitor arrivals with residential property prices. The main dataset covers 62 quarters and the transaction-price sensitivity dataset covers 66 quarters.
+
+![Comparison of correlations in levels and changes](assets/macao-levels-vs-changes.png)
+
+The goods-export correlation fell from +0.652 in log levels to −0.007 in log changes. This result describes an association and depends on how the series are transformed.
+
+**My role:** I contributed to quality review by checking data consistency, Notebook reproducibility and agreement across the final materials.
+
+[Team 02 data, Notebook and reproduction instructions](https://github.com/origami00025-lab/CISC7204-Class_C-Team_02-FinalProject)
+
 The styled website entry is the adjacent index.html. This index.md provides the Markdown entry requested in the course instructions and a readable content alternative.
